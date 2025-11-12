@@ -1,0 +1,13 @@
+name: Notion MCP server config
+version: 0.0.1
+schema: v1
+mcpServers:
+  - name: Notion MCP Server
+    command: npx
+    args:
+      - -y
+      - "@notionhq/notion-mcp-server"
+      - start
+    env: {
+      NOTION_TOKEN: REPLACE_NOTION_TOKEN
+    }
